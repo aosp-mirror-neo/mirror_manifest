@@ -2302,6 +2302,7 @@
   <project name="platform/packages/apps/StorageManager" />
   <project name="platform/packages/apps/StudioManager" />
   <project name="platform/packages/apps/Sync" />
+  <project name="platform/packages/apps/SystemUIAuxiliary" />
   <project name="platform/packages/apps/SystemUIGo" />
   <project name="platform/packages/apps/TV" />
   <project name="platform/packages/apps/Tag" />

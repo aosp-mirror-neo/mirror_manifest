@@ -2840,6 +2840,7 @@
   <project name="platform/system/software_defined_vehicle/vsidl" />
   <project name="platform/system/usb" />
   <project name="platform/system/weaver" />
+  <project name="platform/tools/libpts" />
   <project name="platform/tools/lightbuild" />
   <project name="platform/tools/mainline" />
   <project name="platform/tools/rootcanal" />

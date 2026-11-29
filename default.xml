@@ -2676,6 +2676,7 @@
   <project name="platform/prebuilts/module_sdk/CrashRecovery" />
   <project name="platform/prebuilts/module_sdk/DeviceLock" />
   <project name="platform/prebuilts/module_sdk/Files" />
+  <project name="platform/prebuilts/module_sdk/Graphics" />
   <project name="platform/prebuilts/module_sdk/HealthFitness" />
   <project name="platform/prebuilts/module_sdk/IPsec" />
   <project name="platform/prebuilts/module_sdk/Media" />

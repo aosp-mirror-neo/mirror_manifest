@@ -1157,6 +1157,7 @@
   <project name="platform/external/openssh" />
   <project name="platform/external/openssl" />
   <project name="platform/external/opentelemetry-java" />
+  <project name="platform/external/opentelemetry-semconv" />
   <project name="platform/external/openthread" />
   <project name="platform/external/openvpn" />
   <project name="platform/external/openwrt-prebuilts" />

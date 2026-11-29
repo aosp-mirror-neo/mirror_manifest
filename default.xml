@@ -1254,6 +1254,7 @@
   <project name="platform/external/python/packaging" />
   <project name="platform/external/python/parse" />
   <project name="platform/external/python/parse_type" />
+  <project name="platform/external/python/pathspec" />
   <project name="platform/external/python/pexpect" />
   <project name="platform/external/python/pillow" />
   <project name="platform/external/python/pluggy" />

@@ -1904,6 +1904,7 @@
   <project name="platform/external/vulkan-headers" />
   <project name="platform/external/vulkan-profiles" />
   <project name="platform/external/vulkan-tools" />
+  <project name="platform/external/vulkan-utility-libraries" />
   <project name="platform/external/vulkan-validation-layers" />
   <project name="platform/external/walt" />
   <project name="platform/external/wayland" />

@@ -729,6 +729,7 @@
   <project name="platform/external/fdlibm" />
   <project name="platform/external/fec" />
   <project name="platform/external/federated-compute" />
+  <project name="platform/external/ff-a-acs" />
   <project name="platform/external/fff" />
   <project name="platform/external/ffmpeg" />
   <project name="platform/external/fft2d" />

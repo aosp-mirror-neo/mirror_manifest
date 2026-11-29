@@ -1250,6 +1250,7 @@
   <project name="platform/external/python/mock" />
   <project name="platform/external/python/more-itertools" />
   <project name="platform/external/python/mypy" />
+  <project name="platform/external/python/mypy-extensions" />
   <project name="platform/external/python/numpy" />
   <project name="platform/external/python/oauth2client" />
   <project name="platform/external/python/olefile" />

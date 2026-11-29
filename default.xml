@@ -1148,6 +1148,7 @@
   <project name="platform/external/open-vcdiff" />
   <project name="platform/external/opencensus-go" />
   <project name="platform/external/opencensus-java" />
+  <project name="platform/external/opencl-kernel-profiler" />
   <project name="platform/external/opencl/llvm-project" />
   <project name="platform/external/opencore" />
   <project name="platform/external/opencv" />

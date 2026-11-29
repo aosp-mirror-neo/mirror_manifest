@@ -858,6 +858,7 @@
   <project name="platform/external/impress-prebuilts" />
   <project name="platform/external/ims" />
   <project name="platform/external/ink-stroke-modeler" />
+  <project name="platform/external/intel-linux-microcode-data-files" />
   <project name="platform/external/intel-media-driver" />
   <project name="platform/external/intel-pmt-metadata" />
   <project name="platform/external/intellij-plugins" />

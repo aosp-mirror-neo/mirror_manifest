@@ -1904,6 +1904,7 @@
   <project name="platform/external/volley" />
   <project name="platform/external/vulkan-headers" />
   <project name="platform/external/vulkan-profiles" />
+  <project name="platform/external/vulkan-shader-profiler" />
   <project name="platform/external/vulkan-tools" />
   <project name="platform/external/vulkan-utility-libraries" />
   <project name="platform/external/vulkan-validation-layers" />

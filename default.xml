@@ -1899,6 +1899,7 @@
   <project name="platform/external/volk" />
   <project name="platform/external/volley" />
   <project name="platform/external/vulkan-headers" />
+  <project name="platform/external/vulkan-profiles" />
   <project name="platform/external/vulkan-tools" />
   <project name="platform/external/vulkan-validation-layers" />
   <project name="platform/external/walt" />

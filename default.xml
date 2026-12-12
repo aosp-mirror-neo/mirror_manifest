@@ -2472,6 +2472,7 @@
   <project name="platform/prebuilts/au-generator" />
   <project name="platform/prebuilts/bazel/common" />
   <project name="platform/prebuilts/bazel/darwin-x86_64" />
+  <project name="platform/prebuilts/bazel/linux-arm64" />
   <project name="platform/prebuilts/bazel/linux-x86_64" />
   <project name="platform/prebuilts/bazel/windows-x86_64" />
   <project name="platform/prebuilts/boot-artifacts" />
